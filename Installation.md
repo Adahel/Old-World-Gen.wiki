@@ -1,5 +1,5 @@
-**Client:**
-
+**Installation:** <p> </p>
+**Client:** <p> </p>
 1. Backup your worlds!
 2. Install the recommended version of Minecraft Forge.
 3. Place the jar file into your .minecraft/mod folder.
@@ -11,10 +11,7 @@
 9. Click on create new world.
  <p> </p>
 
-**Server:**
-
- <p> </p>
-
+**Server:** <p> </p>
 1. Install the client version. (see above)
 2. Install the recommended version of Minecraft Forge on your server.
 3. Place the jar file into your YourServerFolder/mod folder.
