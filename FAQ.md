@@ -1,0 +1,3 @@
+**Frequently asked questions:** <p> </p> **Do my old seeds (like Gargamel and Glacier) work again?** <p> </p> Yes. <p> </p>**Does this Mod add new Blocks/items?** <p> </p> No, this mod adds nothing beyond the terrain generation. <p> </p> **Can I include OWG in my modpack?** <p> </p> Yes, as long as you don't make any money out of it. 
+
+ The Minecraft EULA does not allow commercial activity of derived products. <p> </p>
